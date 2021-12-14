@@ -2,7 +2,9 @@ This assumes your main workstation is Mac using VS Code, but should work using W
 
 First, set up your machines. For reference, my main is a macOS Catalina laptop, then I have a Windows 10 workstation, and an Ubuntu 18 LTS laptop. Using VMs or not, make sure they are network accessible from your main. 
 
-Install [VS Code](https://code.visualstudio.com/download) on each. Also install the "Remote Development" extension by Microsoft from the extension browser in VS Code. This installs several Remote extensions, but the one we need if you have to pick one is the "Remote - SSH" extension. You'll also want to install [git](https://git-scm.com/downloads) and [Go](https://go.dev/dl/), which should be as straightforward as VS Code. However, you also need to install and set up OpenSSH server, which is slightly more involved.
+Install [VS Code](https://code.visualstudio.com/download) on each. Also install the "Remote Development" extension by Microsoft from the extension browser in VS Code. This installs several Remote extensions, but the one we need if you have to pick one is the "Remote - SSH" extension. You'll also want to install [git](https://git-scm.com/downloads) and [Go](https://go.dev/dl/), which should be as straightforward as VS Code. However, you also need to install and set up OpenSSH server, which is slightly more involved. See next section.
+
+On Windows, you also want to install [tdm-gcc](https://jmeubank.github.io/tdm-gcc/), a Windows friendly gcc compiler for building cgo programs. You want gcc on Linux as well, but it will come with the Linux specific dependency gtk-webkit2 (`libwebkit2gtk-4.0-dev` on Ubuntu apt).
 
 ## [Installing SSH on Windows](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse)
 
