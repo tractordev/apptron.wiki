@@ -61,6 +61,3 @@ x0vncserver -PasswordFile=/home/whatever/.vnc/passwd
 
 ## Using VNC from Mac
 There is a built-in VNC viewer on macOS. From Finder, click the `Go` menu then `Connect to Server...` and put in the machine IP prefixed with `vnc://`. Unless configured otherwise, you shouldn't need a port (VNC is usually 5900).
-
-## Using VNC from VS Code
-For a Linux Remote VS Code workspace, if you install the extension called "vnc-extension", you can keep a VNC viewer in a tab in VS Code. Unfortunately, this doesn't work on Windows, which is annoying because Windows needs this the most given you can't launch a GUI application from the VS Code terminal.
